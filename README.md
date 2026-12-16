@@ -4,6 +4,8 @@ Single-seaters, serious handling and circuits made by the people who drive them.
 
 **Nothing to play yet.** The project opens, the checks run and the first tasks are waiting.
 
+**[Open the latest version in your browser](https://insert-fork.github.io/formula-racing/).** It updates every time a change is accepted. For now it only shows a start screen.
+
 ## First version
 
 One car and one circuit, with handling that feels right. In the first version you can:
