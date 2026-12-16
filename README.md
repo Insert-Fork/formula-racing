@@ -4,7 +4,9 @@ Single-seaters, serious handling and circuits made by the people who drive them.
 
 **Nothing to play yet.** The project opens, the checks run and the first tasks are waiting.
 
-**[Open the latest version in your browser](https://insert-fork.github.io/formula-racing/).** It updates every time a change is accepted. For now it only shows a start screen.
+**[Download the latest version for Windows](https://github.com/Insert-Fork/formula-racing/releases/download/latest-build/formula-racing-windows.zip).** It updates every time a change is accepted. For now it only shows a start screen. Windows may warn you that it doesn't know the app, because we don't sign our builds yet.
+
+[What we're making](VISION.md) explains how the game should feel and look.
 
 ## First version
 
@@ -36,6 +38,7 @@ It will follow [AGENTS.md](AGENTS.md). You choose the task, you play the result 
 
 - **[Core](https://github.com/Insert-Fork/formula-racing/issues?q=is%3Aissue+milestone%3ACore):** what the first version needs. We build all of it, with no vote.
 - **[Community](https://github.com/Insert-Fork/formula-racing/issues?q=is%3Aissue+milestone%3ACommunity+sort%3Areactions-%2B1-desc):** what comes next. Add a 👍 to the ideas you want, and the most voted ones go first.
+- **Mac and Linux:** each has its own milestone, for people who want to bring the game there.
 - **[Milestones](https://github.com/Insert-Fork/formula-racing/milestones):** how far along we are.
 
 ## Looking for a lead
